@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jagadish Mamidi</h1>
+<h1 align="center">Hi 👋, I'm Jagadeesh Mamidi</h1>
 
 <h3 align="center">Cybersecurity Student | Python Developer | Networking Enthusiast</h3>
 
